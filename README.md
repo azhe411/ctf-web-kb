@@ -139,4 +139,4 @@ node build.mjs
 
 ## 许可
 
-[MIT](LICENSE) —— 随便用，改完能提个 PR 就更好了
+[MITNC-1.0](LICENSE) —— 按许可条款使用，改完能提个 PR 就更好了
